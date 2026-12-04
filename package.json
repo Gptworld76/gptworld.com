@@ -1,0 +1,11 @@
+{
+  "name": "gptworld-site",
+  "version": "1.0.0",
+  "description": "Сайт GPTWORLD + Telegram-relay для жалоб и анкет",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
